@@ -4,7 +4,6 @@ public class Greeting {
         Scanner sc = new Scanner(System.in);
         System.out.println("enter your name here.  ");
         String name = sc.nextLine();
-        // String str = name.toUpperCase();
         System.out.println("hey "+name.toUpperCase()+" nice to meet you!");
 
     }
